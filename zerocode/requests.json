@@ -1,0 +1,10 @@
+[
+  {
+    "server": "primary",
+    "model": "old"
+  },
+  {
+    "server": "local",
+    "model": "new-edited"
+  }
+]

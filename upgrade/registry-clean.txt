@@ -1,0 +1,14 @@
+zeroclaw 0.9.0 (6c78ba5)
+zeroclaw 0.9.0 (v0.9.0-539-gdb50b7e45b)
+Candidate SHA-256 3d413d5b6a588550dbe615806df6a451194ae8bdeac990eec812ba86b65f8d16
+V4 selections {'research': 'openai.old', 'support': 'openai.shared'}
+V5 selections {'research': 'openai.old', 'support': 'openai.shared'}
+openai.old -> legacy.openai.old -> old
+openai.new -> legacy.openai.new -> new
+openai.shared -> legacy.openai.shared -> support
+Backup config.toml.v4.backup mode 0o600
+Preserved comments 9
+Repeated migration preserved SHA-256 92761c25e4b4d68114e589504f0ef3fb31f7420068855081649c08715b789122
+Edited V5 selections {'research': 'openai.new', 'support': 'openai.shared'}
+Restored V4 selections {'research': 'openai.old', 'support': 'openai.shared'}
+PASS migration, parsing policy, comments, environment masking, private backup and downgrade

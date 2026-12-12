@@ -1,0 +1,173 @@
+{
+  "head": "db50b7e45b47c420a5d1bba4b655f264f064a49c",
+  "webTree": "95bbf6d45442ca3a4f7bcf516e9b243318f09ac3",
+  "fixtureSource": "f36933d439998c4cad30b2802c9b24c9ebc2eac0",
+  "node": "v24.2.0",
+  "renderer": "React test renderer with the live HTTP client and local daemon",
+  "binaryVersion": "zeroclaw 0.9.0 (v0.9.0-539-gdb50b7e45b)",
+  "binarySha256": "3d413d5b6a588550dbe615806df6a451194ae8bdeac990eec812ba86b65f8d16",
+  "phases": [
+    {
+      "mode": "edit",
+      "trace": [
+        [
+          "GET",
+          200
+        ],
+        [
+          "GET",
+          200
+        ],
+        [
+          "GET",
+          200
+        ],
+        [
+          "PUT",
+          200
+        ],
+        [
+          "GET",
+          200
+        ],
+        [
+          "GET",
+          200
+        ],
+        [
+          "PUT",
+          400
+        ],
+        [
+          "GET",
+          200
+        ],
+        [
+          "GET",
+          200
+        ]
+      ],
+      "save": true,
+      "masked": true,
+      "staleRefused": true,
+      "draftPreserved": true,
+      "reloaded": true,
+      "dottedRefs": true,
+      "views": [
+        {
+          "name": "Initial model",
+          "controls": [
+            "Connections",
+            "Models",
+            "Model presets",
+            "Fallback",
+            "Save registry",
+            "Reload registry"
+          ],
+          "selectedSection": "Models",
+          "key": "openai.old",
+          "provider": "legacy.openai.old",
+          "upstream": "old"
+        },
+        {
+          "name": "Saved model",
+          "controls": [
+            "Connections",
+            "Models",
+            "Model presets",
+            "Fallback",
+            "Save registry",
+            "Reload registry"
+          ],
+          "selectedSection": "Models",
+          "key": "openai.old",
+          "provider": "legacy.openai.old",
+          "upstream": "web.edited.v5"
+        },
+        {
+          "name": "Stale second editor kept the draft",
+          "controls": [
+            "Connections",
+            "Models",
+            "Model presets",
+            "Fallback",
+            "Save registry",
+            "Reload registry"
+          ],
+          "selectedSection": "Models",
+          "key": "openai.old",
+          "provider": "legacy.openai.old",
+          "upstream": "obsolete.write",
+          "alert": "Registry changed. Reload required."
+        },
+        {
+          "name": "Reloaded second editor",
+          "controls": [
+            "Connections",
+            "Models",
+            "Model presets",
+            "Fallback",
+            "Save registry",
+            "Reload registry"
+          ],
+          "selectedSection": "Models",
+          "key": "openai.old",
+          "provider": "legacy.openai.old",
+          "upstream": "web.edited.v5"
+        },
+        {
+          "name": "Connection settings",
+          "controls": [
+            "Connections",
+            "Models",
+            "Model presets",
+            "Fallback",
+            "Save registry",
+            "Reload registry"
+          ],
+          "selectedSection": "Connections",
+          "allConnectionKeysMasked": true
+        }
+      ]
+    },
+    {
+      "mode": "restart",
+      "trace": [
+        [
+          "GET",
+          200
+        ],
+        [
+          "GET",
+          200
+        ]
+      ],
+      "masked": true,
+      "readback": true,
+      "siblingSelections": true,
+      "views": [
+        {
+          "name": "Fresh editor after daemon restart",
+          "controls": [
+            "Connections",
+            "Models",
+            "Model presets",
+            "Fallback",
+            "Save registry",
+            "Reload registry"
+          ],
+          "selectedSection": "Models",
+          "key": "openai.old",
+          "provider": "legacy.openai.old",
+          "upstream": "web.edited.v5"
+        }
+      ]
+    }
+  ],
+  "providerAfterRestart": {
+    "requests": 1,
+    "upstream": "web.edited.v5",
+    "originalCredentialMatched": true
+  },
+  "result": "PASS"
+}
