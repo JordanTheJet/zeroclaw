@@ -1,0 +1,22 @@
+Binary SHA256 7581c47c1740732e6988d6d7de241559ef097c277220b243292e1ba2c9f03e67
+pre-cancel owner records: [(['agents', 'research', 'model_provider'], 'pending', 1, 1)]
+terminal: cancelled post-cancel owner records: [(['agents', 'research', 'model_provider'], 'applied_live', 1, 1)]
+cancel_stream ['support', 'old', 'support', 'support'] ['new']
+PASS cancellation: old provider held past 3.59s; pending, cancelled, applied_live on same session and revision; one new request completed before old release, Support read once
+override and default respective records: [] [(['agents', 'research', 'model_provider'], 'applied_live', 1, 2)]
+override_stream ['old', 'old'] ['new', 'new']
+PASS explicit override: pinned old -> old, inheriting and newly created sessions -> new
+wire request: support stream: True
+wire request: old stream: False
+wire request: old stream: True
+fallback direct and dependent owner records: [(['providers', 'models', 'openai.old', 'model'], 'applied_live', 2, 2)] [(['providers', 'models', 'openai.old', 'model'], 'applied_live', 2, 1)]
+wire request: support stream: True
+wire request: revised stream: False
+wire request: revised stream: True
+fallback provider requests: ['support', 'old', 'old', 'support', 'revised', 'revised']
+fallback ['support', 'old', 'old', 'support', 'revised', 'revised'] []
+PASS shared fallback: primary failure used old then revised; shared target and fallback-only session matched
+First save, streaming [(['agents', 'research', 'model_provider'], 'pending', 1, 1)] idle [(['agents', 'research', 'model_provider'], 'applied_live', 1, 2)]
+Retry published revision 2 and retained both session receipts on revision 1
+two_inheriting ['old'] ['new', 'new']
+PASS two inheriting Research sessions, one pending and one applied on the same revision, both then used new

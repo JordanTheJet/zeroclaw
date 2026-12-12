@@ -1,0 +1,8 @@
+Binary SHA256 7581c47c1740732e6988d6d7de241559ef097c277220b243292e1ba2c9f03e67
+Saved openai.new session status pending revision 1
+Saved openai.old session status pending revision 2
+Saved openai.new session status pending revision 3
+Unknown model refused -32602
+Installed applied_live revision 3
+supersede ['old'] ['new']
+PASS 3 edits supersede pending binding, bad reference refused, revision 3 installed once

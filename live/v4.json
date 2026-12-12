@@ -1,0 +1,94 @@
+{
+  "revision": "df0243849a40ebf479281244927eee74549d4c1e",
+  "binary_sha256": "b7261bc1f72c4626add2363e2843c39ba2a94a2afd91927fd4ed929cdc226c40",
+  "test_sha256": "788cacf7f1d1c093ce2521e03792f84285d61448ae288c2969d8163cb72cc1a0",
+  "fixture_sha256": "131e66f310bd4bb7d8fe1c17073d115fd75fe3a060b598598d31dadc0480727b",
+  "mode": "busy",
+  "command": "zeroclaw config set --no-interactive agents.research.model_provider openai.new",
+  "clock": "Seconds since the first pending approval, using the monotonic clock.",
+  "notes": "The CLI result is collected after the second Support session has answered. Timings include both tasks. The test releases the original stream only after the edit returns.",
+  "events": [
+    {
+      "t": 0.0,
+      "event": "approval",
+      "tool": "file_read"
+    },
+    {
+      "t": 0.019705,
+      "event": "stream",
+      "model": "old"
+    },
+    {
+      "t": 0.024678,
+      "event": "cli_started",
+      "selection": [
+        "agents",
+        "research",
+        "model_provider"
+      ]
+    },
+    {
+      "t": 0.048316,
+      "event": "sibling",
+      "model": "support",
+      "completed": true
+    },
+    {
+      "t": 3.196489,
+      "event": "cli_collected",
+      "exit": 1,
+      "busy_error": -32002
+    },
+    {
+      "t": 3.196551,
+      "event": "joint",
+      "seconds": 3.176828,
+      "primary": [
+        "support",
+        "old",
+        "support"
+      ],
+      "local": []
+    },
+    {
+      "t": 3.197206,
+      "event": "release",
+      "selection": "openai.old"
+    },
+    {
+      "t": 3.201238,
+      "event": "first_reply",
+      "model": "old",
+      "completed": true
+    },
+    {
+      "t": 3.217399,
+      "event": "approved",
+      "name": "file_read",
+      "calls": 1,
+      "results": 1
+    },
+    {
+      "t": 3.250156,
+      "event": "next_reply",
+      "model": "old",
+      "primary": [
+        "support",
+        "old",
+        "support",
+        "support",
+        "old"
+      ],
+      "local": []
+    },
+    {
+      "t": 3.26701,
+      "event": "verified",
+      "same_socket": true,
+      "existing_sessions": 3,
+      "new_connection": true,
+      "daemon_running": true
+    }
+  ],
+  "assertions": "passed"
+}

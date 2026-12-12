@@ -23,6 +23,8 @@ The replay uses actual ANSI cells captured with `tmux capture-pane -e -p` at 108
 
 ## Reproduce the check
 
+[Capture and render both terminal sizes](replay/README.md)
+
 Use [the registry and client source](https://github.com/zeroclaw-labs/zeroclaw/commit/db50b7e45b47c420a5d1bba4b655f264f064a49c) and [the synthetic V4 fixture](https://github.com/zeroclaw-labs/zeroclaw/blob/f36933d439998c4cad30b2802c9b24c9ebc2eac0/tests/fixtures/live-model-v4.toml). The test used macOS arm64, English, tmux 3.6b and two isolated loopback Responses endpoints. Each endpoint returned the model name it received. Use a separate configuration directory for each width.
 
 1. Build the matching binaries with `cargo build --locked -p zeroclaw -p zerocode --bin zeroclaw --bin zerocode --no-default-features --features zeroclaw/agent-runtime,zeroclaw/gateway`.
